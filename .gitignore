@@ -16,7 +16,6 @@ ENV/
 *.7z
 *.npy
 *.docx
-A9/Text2Face/Text2Face/model/
 A9/Text2Face/Text2Face/Dataset/
 A9/Text2Face/Text2Face/raw_2.0.jsonl
 A9/Text2Face/Text2Face/venv/
